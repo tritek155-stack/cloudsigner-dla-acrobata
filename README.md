@@ -7,6 +7,12 @@ Mała aplikacja na macOS, dzięki której **Adobe Acrobat widzi certyfikat z Cry
 >
 > Aplikacja nie podpisuje dokumentów i nie ma dostępu do certyfikatów, kluczy ani PIN-ów. Podpis nadal wykonuje CloudSigner. Za ważność podpisów odpowiada dostawca usługi.
 
+## Pobierz
+
+**[⬇ Pobierz CloudSigner dla Acrobata 1.0.0 (ZIP)](https://github.com/tritek155-stack/cloudsigner-dla-acrobata/releases/download/v1.0.0/CloudSigner-dla-Acrobata-1.0.0.zip)**
+
+macOS 13 lub nowszy. Po pobraniu przejdź do [instalacji](#instalacja-raz). Wszystkie wersje i sumy SHA-256 są w zakładce [Releases](../../releases).
+
 ## Na czym polega problem
 
 Nowsze wersje Adobe Acrobat na macOS działają w trybie chronionym (sandbox). W tym trybie moduł CloudSignera nie znajduje swojego pliku z ustawieniami połączenia. Skutki:
@@ -24,7 +30,7 @@ Ta aplikacja na bieżąco przekazuje Acrobatowi aktualne ustawienia CloudSignera
 
 ## Instalacja (raz)
 
-1. Pobierz plik `CloudSigner-dla-Acrobata-….zip` z zakładki **[Releases](../../releases/latest)**.
+1. Pobierz plik **[CloudSigner-dla-Acrobata-1.0.0.zip](https://github.com/tritek155-stack/cloudsigner-dla-acrobata/releases/download/v1.0.0/CloudSigner-dla-Acrobata-1.0.0.zip)**.
 2. Otwórz pobrany plik. Przeciągnij aplikację **CloudSigner dla Acrobata** do folderu **Programy**.
 3. Kliknij aplikację dwukrotnie. Przy pierwszym uruchomieniu macOS ją zablokuje (powód w sekcji [Dlaczego macOS ostrzega](#dlaczego-macos-ostrzega-przed-aplikacją)):
    1. W komunikacie kliknij **Gotowe** (albo **OK**).
