@@ -161,7 +161,7 @@ Aplikacja (arm64 + x86_64) i ZIP trafią do katalogu `dist/`.
 
 ### Przetestowano
 
-Pełna ścieżka (wykrycie certyfikatu, podpis PDF, ponowne uruchomienie CloudSignera) została sprawdzona w jednej konfiguracji: macOS 27.2.1 (Apple Silicon), Adobe Acrobat 26.003.22210, CryptoTech CloudSigner 2.0.0.261. Inne wersje, Maki z procesorem Intel i starsze systemy nie zostały sprawdzone. Zgłoszenia z innych konfiguracji są mile widziane.
+Pełna ścieżka (wykrycie certyfikatu, podpis PDF, ponowne uruchomienie CloudSignera) została sprawdzona w jednej konfiguracji: macOS 27.2.1 (Apple Silicon), Adobe Acrobat 26.003.22210, CryptoTech CloudSigner 2.0.0.261. Podpisywanie potwierdzono także na macOS 27.3. Inne wersje, Maki z procesorem Intel i starsze systemy nie zostały sprawdzone. Zgłoszenia z innych konfiguracji są mile widziane.
 
 ### Znane ograniczenia
 
